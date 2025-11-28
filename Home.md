@@ -22,3 +22,10 @@
 - 주제 입력 즉시 연구의 족보(Lineage)가 한 장의 지도로 펼쳐짐.
 - 그래프 노드의 크기나 색상을 통해 '영향력 있는 논문', '최신 논문'을 시각적으로 즉시 식별 가능.
 - 유사한 방법론이나 주제를 가진 연구끼리 자동으로 그룹화되어 시각적으로 구분됨.
+
+## 5. Sketch
+**Input**
+구글 기본 페이지 같은 하나의 텍스트 박스로 입력주기
+
+**Output**
+<img width="1421" height="1011" alt="image" src="https://github.com/user-attachments/assets/dd371c63-ed00-4c6d-a565-5d6d960595b3" />
